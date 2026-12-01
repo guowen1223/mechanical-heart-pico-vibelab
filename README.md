@@ -8,5 +8,5 @@ The locally compiled native binary and its metadata are recorded in
 verification ran `:launcher:assembleRelease` and confirmed
 `:unityLibrary:buildIl2Cpp SKIPPED`. The local APK is stored separately.
 
-Package ID: `com.damao.jixiegongx`. Video see-through, room capture,
+Version 1.3 (Android version code 2) uses package ID `com.damao.jixiegongx`. Video see-through, room capture,
 and Multiview are enabled in the exported manifest.
